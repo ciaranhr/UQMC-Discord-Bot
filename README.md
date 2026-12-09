@@ -8,7 +8,7 @@ Everything is **read-only**: the bot never changes the sheets or Wix.
 
 ```
  Google Sheets ──┐                         ┌── Discord server
- (CSV / Drive) │     ┌───────────────┐   │   slash commands
+ (CSV / Drive) │        ┌───────────────┐   │   slash commands
                  ├───► │  UQMC Bot      │ ◄─┤   scheduled posts
  Wix API ────────┘     │  (Linux VPS)   │   │
  (API key)             └───────────────┘   └──
